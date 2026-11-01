@@ -6,10 +6,13 @@ import Experiencia from "./pages/Experiencia/index"
 import Projetos from "./pages/Projetos/index"
 import Sobre from "./pages/Sobre/index"
 import Habilidades from "./pages/Habilidades/index"
+import StarsBackground from "./components/StarsBackground"
 
 function App() {
 
   return (
+    <>
+      <StarsBackground />
     <main className='w-full h-screen flex flex-col'>
       <Header />
       <Home />
@@ -20,6 +23,7 @@ function App() {
       <Contato />
       <Footer />
     </main>
+    </>
   )
 }
 

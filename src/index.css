@@ -12,4 +12,56 @@ html, body {
 }
 
 
+/* Cintilação das estrelas */
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(0.7);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.4);
+  }
+}
+
+/* Movimento das estrelas cadentes */
+@keyframes shooting {
+  0% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(0);
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  25% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(500px);
+  }
+
+  100% {
+    opacity: 0;
+    transform: rotate(-35deg) translateX(500px);
+  }
+}
+
+/* Animações personalizadas */
+@theme {
+  --animate-twinkle: twinkle ease-in-out infinite;
+  --animate-shooting: shooting linear infinite;
+}
+
+/* Acessibilidade */
+@media (prefers-reduced-motion: reduce) {
+  .animate-twinkle,
+  .animate-shooting {
+    animation: none !important;
+    opacity: 0.5;
+  }
+}
+
+
+
 
