@@ -1,78 +1,130 @@
-import NeonButton from "../../components/NeonButton";
 
 export default function Home() {
+  const stack = ["React", "Java", "Python", "C"];
+
   return (
-    <section
-      id="inicio"
-      className="relative min-h-screen flex items-center justify-center bg-black ">
+    <main
+      id="home"
+      className="scroll-mt-20 bg-[#090c0b] px-5 pb-15 text-white sm:px-8 lg:px-12"
+    >
+      <div className="mx-auto w-full max-w-7xl">
 
-  
-  {/* Black Basic Grid Background */}
-  <div
-    className="absolute inset-0 z-0"
-    style={{
-      background: "#000000",
-      backgroundImage: `
-        linear-gradient(to right, rgba(75, 85, 99, 0.4) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(75, 85, 99, 0.4) 1px, transparent 1px)
-      `,
-      backgroundSize: "40px 40px",
-    }}
-  />
+        {/* Hero */}
+        <section className="grid min-h-125 grid-cols-1 items-center gap-10 border-b border-white/10 py-14 sm:py-16 md:min-h-140 md:grid-cols-2 md:gap-8 lg:gap-16 lg:py-20">
 
+          {/* Apresentação */}
+          <div className="min-w-0">
 
+            <span className="mb-5 inline-flex max-w-full items-center gap-2 rounded-full border border-white/15 px-3 py-1.5 text-[10px] font-medium text-[#c5ff3d] sm:text-xs">
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#c5ff3d]" />
+              Desenvolvedor Full Stack
+            </span>
 
-      {/* Glow central */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div
-          className="
-            absolute top-1/2 left-1/2
-            w-64 h-64
-            sm:w-96 sm:h-96
-            md:w-lg md:h-128
-            -translate-x-1/2 -translate-y-1/2
-            rounded-full bg-cyan-600/40
-            blur-[120px] sm:blur-[160px]
-          "
-        />
-      </div>
+            <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl xl:text-7xl">
+              Código limpo.
+              <br />
+              <span className="text-[#c5ff3d]">Produto</span> que
+              <br />
+              funciona.
+            </h1>
 
-      {/* Conteúdo */}
-      <div className="relative z-10 w-full max-w-5xl px-6 text-center">
-        {/* Cargo */}
-        <span className="text-xs sm:text-lg tracking-[0.25em] text-white uppercase">
-          Desenvolvedor Front-End
-        </span>
+            <p className="mt-5 max-w-lg text-sm leading-relaxed text-gray-400 sm:text-base">
+              Sou Pedro Arthur, desenvolvedor Full-Stack e estudante
+              universitário. Transformo ideias em soluções digitais,
+              unindo criatividade, lógica de programação e tecnologia
+              para desenvolver aplicações funcionais.
+            </p>
 
-        {/* Nome */}
-        <h1 className="mt-6 text-4xl sm:text-6xl md:text-7xl font-extrabold text-white leading-tight">
-          PEDRO ARTHUR
-        </h1>
+            {/* Botões */}
+            <div className="mt-7 flex flex-wrap gap-3">
 
-        {/* Descrição */}
-        <p className="mt-6 text-base sm:text-lg text-gray-400 max-w-3xl mx-auto leading-relaxed">
-          Transformando ideias em{" "}
-          <span className="text-white font-medium">experiências digitais</span>.
-          Focado em interfaces modernas, funcionais e centradas no usuário.
-        </p>
+              <a
+                href="#projetos"
+                className="inline-flex items-center justify-center rounded-lg bg-[#c5ff3d] px-5 py-3 text-xs font-bold text-black transition duration-200 hover:bg-[#b0ed2b] hover:shadow-[0_0_20px_rgba(197,255,61,0.12)] sm:text-sm"
+              >
+                Ver projetos →
+              </a>
 
-        {/* Botões */}
-        <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a
-            href="#projetos"
-            className="relative group inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-cyan-400 text-white font-medium hover:bg-cyan-400/90 transition overflow-hidden"
-          >
-            Ver Projetos
+              <a
+                href="#contato"
+                className="inline-flex items-center justify-center rounded-lg border border-white/15 px-5 py-3 text-xs font-semibold text-white transition duration-200 hover:border-[#c5ff3d] hover:text-[#c5ff3d] sm:text-sm"
+              >
+                Falar comigo
+              </a>
+
+            </div>
+          </div>
+
+          {/* Card de código */}
+          <div className="w-full min-w-0">
+
+            <div className="overflow-hidden rounded-xl border border-white/10 bg-[#121715] shadow-2xl shadow-black/20">
+
+              {/* Barra superior */}
+              <div className="flex items-center gap-2 border-b border-white/10 px-4 py-3">
+
+                <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
+                <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
+                <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
+
+                <span className="ml-2 truncate font-mono text-[10px] text-gray-500 sm:text-xs">
+                  Portfolio.jsx
+                </span>
+
+              </div>
+
+              {/* Código */}
+              <div className="overflow-x-auto p-4 sm:p-6">
+
+                <pre className="min-w-max font-mono text-[10px] leading-[2.2] sm:text-xs">
+                  <code>
+                    <span className="text-gray-400">const</span>{" "}
+                    <span className="text-[#c5ff3d]">Dev</span>{" "}
+                    <span className="text-white">= {"{"}</span>
+                    {"\n"}
+                    {"  "}nome: <span className="text-[#c5ff3d]">"Pedro Arthur"</span>,
+                    {"\n"}
+                    {"  "}foco: <span className="text-[#c5ff3d]">"Full Stack"</span>,
+                    {"\n"}
+                    {"  "}front: <span className="text-[#c5ff3d]">"React"</span>,
+                    {"\n"}
+                    {"  "}back: <span className="text-[#c5ff3d]">["Java", "Python", "C"]</span>,
+                    {"\n"}
+                    {"  "}ativo: <span className="text-[#c5ff3d]">true</span>,
+                    {"\n"}
+                    <span className="text-white">{"};"}</span>
+                  </code>
+                </pre>
+
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        {/* Stack */}
+        <section className="flex flex-wrap items-center gap-2.5 py-6 sm:gap-3 sm:py-7">
+
+          <span className="mr-1 font-mono text-[10px] text-gray-500 sm:text-xs">
+            // stack
+          </span>
+
+          {stack.map((tech, index) => (
             <span
-              className="absolute top-0 -left-25 h-full w-25 opacity-60
-          bg-[linear-gradient(120deg,rgba(255,255,255,0)_30%,rgba(255,255,255,0.8),rgba(255,255,255,0)_70%)]
-          group-hover:animate-[shine_1.5s_ease-out_infinite]"
-            />
-          </a>
+              key={tech}
+              className={`rounded-full border px-3 py-1.5 text-[10px] transition sm:text-xs ${
+                index === 0
+                  ? "border-[#c5ff3d]/30 text-[#c5ff3d]"
+                  : "border-white/10 text-gray-300 hover:border-white/25"
+              }`}
+            >
+              {tech}
+            </span>
+          ))}
 
-          <NeonButton href="#contato">Entrar em Contato</NeonButton>
-        </div>
+        </section>
+
       </div>
-    </section>
+    </main>
   );
 }
