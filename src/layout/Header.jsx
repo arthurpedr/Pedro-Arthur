@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -16,7 +15,6 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-white/5 bg-[#090c0b]/95 backdrop-blur-md">
       <nav className="relative mx-auto flex w-full max-w-7xl items-center justify-between px-5 py-4 sm:px-8 lg:px-0">
-
         {/* Logo */}
         <a
           href="#home"
@@ -39,10 +37,10 @@ export default function Header() {
           ))}
 
           <a
-            href="/curriculo.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-lg bg-[#c5ff3d] px-5 py-2.5 text-xs font-bold text-black transition hover:bg-[#b0ed2b] hover:shadow-[0_0_20px_rgba(197,255,61,0.15)] hover:scale-105 duration-300"
+            href="/Curriculo.pdf"
+            download="Curriculo-pedro.pdf"
+            onClick={closeMenu}
+            className="mt-2 rounded-lg bg-[#c5ff3d] px-4 py-3 text-center text-sm font-bold text-black transition hover:bg-[#b0ed2b]"
           >
             Currículo
           </a>
@@ -56,11 +54,7 @@ export default function Header() {
           aria-expanded={menuOpen}
           className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-white transition hover:border-[#c5ff3d]/40 hover:text-[#c5ff3d] md:hidden"
         >
-          {menuOpen ? (
-            <X size={20} />
-          ) : (
-            <Menu size={20} />
-          )}
+          {menuOpen ? <X size={20} /> : <Menu size={20} />}
         </button>
 
         {/* Menu Mobile */}
@@ -72,7 +66,6 @@ export default function Header() {
           }`}
         >
           <div className="flex flex-col gap-1 px-5 py-4 sm:px-8">
-
             {links.map((link) => (
               <a
                 key={link.href}
@@ -85,18 +78,15 @@ export default function Header() {
             ))}
 
             <a
-              href="/curriculo.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/Curriculo.pdf"
+              download="Curriculo-pedro.pdf"
               onClick={closeMenu}
               className="mt-2 rounded-lg bg-[#c5ff3d] px-4 py-3 text-center text-sm font-bold text-black transition hover:bg-[#b0ed2b]"
             >
               Currículo
             </a>
-
           </div>
         </div>
-
       </nav>
     </header>
   );
